@@ -1,0 +1,55 @@
+{
+  "userid": {
+    "S": "<userid>"
+  },
+  "rules": {
+    "M": {
+      "allowlist": {
+        "L": [
+          {
+            "S": "*.google.com"
+          },
+          {
+            "S": "example.com"
+          }
+        ]
+      },
+      "blockip": {
+        "L": [
+          {
+            "S": "157.240.196.35"
+          }
+        ]
+      },
+      "blocklist": {
+        "L": [
+          {
+            "S": "*.facebook.com"
+          },
+          {
+            "S": "*.ya.ru"
+          },
+          {
+            "S": "facebook.com"
+          },
+          {
+            "S": "youtube.com"
+          },
+          {
+            "S": "*.youtube.com"
+          }
+        ]
+      },
+      "redirects": {
+        "M": {
+          "domain.com": {
+            "S": "lukashov.org"
+          },
+          "domain.io": {
+            "S": "lukashov.org"
+          }
+        }
+      }
+    }
+  }
+}

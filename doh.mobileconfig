@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadIdentifier</key>
+      <string>com.domain.dnssettings.<userid></string>
+      <key>PayloadUUID</key>
+      <string>3E4C2B7E-ABCD-1234-89EF-<userid>67890AB</string>
+      <key>PayloadDisplayName</key>
+      <string>DoH for User <userid></string>
+      <key>PayloadDescription</key>
+      <string>Routes all DNS queries over HTTPS to dns.domain.com.</string>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key>
+        <string>HTTPS</string>
+        <key>ServerURL</key>
+        <string>https://dns.domain.com/<userid></string>
+      </dict>
+    </dict>
+  </array>
+
+  <key>PayloadDisplayName</key>
+  <string>domain DNS DoH</string>
+  <key>PayloadIdentifier</key>
+  <string>com.domain.profile.<userid></string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>1A2B3C4D-5678-90AB-CDEF-112233445566</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>
